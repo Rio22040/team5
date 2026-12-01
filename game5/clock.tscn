@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://caa7vy3ch38xk"]
+
+[ext_resource type="Texture2D" uid="uid://c0jw66m5hg8c4" path="res://img/目覚まし時計.png" id="2_4n1wf"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kig64"]
+radius = 100.12991
+
+[node name="clock" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_4n1wf")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CircleShape2D_kig64")

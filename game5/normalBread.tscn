@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c3gw6vrbiw0yr"]
+
+[ext_resource type="Texture2D" uid="uid://mn8vsblphxfu" path="res://img/食パンアイテム.png" id="2_k6fip"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v28jt"]
+radius = 106.36729
+
+[node name="normalBread" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_k6fip")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CircleShape2D_v28jt")
