@@ -2,10 +2,8 @@
 
 [ext_resource type="Script" uid="uid://swr4c5kaffkc" path="res://my_world.gd" id="2_1u75a"]
 [ext_resource type="Texture2D" uid="uid://b5yydh6oxt3qs" path="res://img/背景ドット.png" id="3_1u75a"]
-[ext_resource type="Script" uid="uid://cy4b0w4hiqcso" path="res://student.gd" id="5_vjya4"]
 [ext_resource type="Script" uid="uid://dkb2yjcc0vjvr" path="res://clock.gd" id="7_4iw38"]
-[ext_resource type="Script" uid="uid://c5faq21p6p648" path="res://normal_bread.gd" id="9_53vqn"]
-[ext_resource type="Script" uid="uid://dmmogw2od86jx" path="res://grandma.gd" id="11_4tptd"]
+[ext_resource type="Script" uid="uid://c168mpt1frilb" path="res://back_ground.gd" id="8_3m0a6"]
 [ext_resource type="PackedScene" uid="uid://caa7vy3ch38xk" path="res://clock.tscn" id="res://clock.tscn"]
 [ext_resource type="PackedScene" uid="uid://1yfjhgn6xb56" path="res://grandma.tscn" id="res://grandma.tscn"]
 [ext_resource type="PackedScene" uid="uid://c3gw6vrbiw0yr" path="res://normalBread.tscn" id="res://normalBread.tscn"]
@@ -13,38 +11,50 @@
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kklr2"]
-font_size = 128
+font_size = 64
 font_color = Color(1, 0.12941177, 0, 1)
 outline_size = 10
 outline_color = Color(0, 0, 0, 1)
 
 [node name="MyWorld" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+scale = Vector2(0.7, 0.7)
 script = ExtResource("2_1u75a")
 
-[node name="Sprite2D" parent="." index="0" unique_id=1597890546]
-texture = ExtResource("3_1u75a")
-
 [node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
+z_index = 10
 anchors_preset = -1
 anchor_right = 0.588
 anchor_bottom = 0.209
 offset_right = -307.4
 offset_bottom = -0.05000305
-text = "ライフ："
+text = ""
 label_settings = SubResource("LabelSettings_kklr2")
 
 [node name="student" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://student.tscn")]
+z_index = 1
 position = Vector2(510, 907)
-script = ExtResource("5_vjya4")
+scale = Vector2(0.7, 0.7)
 
-[node name="clock" parent="." index="3" unique_id=464779713 instance=ExtResource("res://clock.tscn")]
-position = Vector2(1891, 786)
+[node name="clock" parent="." index="3" unique_id=464779713 groups=["item"] instance=ExtResource("res://clock.tscn")]
+position = Vector2(820.0001, 410)
 script = ExtResource("7_4iw38")
 
-[node name="normalBread" parent="." index="4" unique_id=1225338876 instance=ExtResource("res://normalBread.tscn")]
-position = Vector2(1543, 988)
-script = ExtResource("9_53vqn")
+[node name="normalBread" parent="." index="4" unique_id=1225338876 groups=["item"] instance=ExtResource("res://normalBread.tscn")]
+position = Vector2(1295.7144, 862.8572)
 
-[node name="grandma" parent="." index="5" unique_id=1362973578 instance=ExtResource("res://grandma.tscn")]
-position = Vector2(2305, 1133)
-script = ExtResource("11_4tptd")
+[node name="grandma" parent="." index="5" unique_id=1362973578 groups=["enemy"] instance=ExtResource("res://grandma.tscn")]
+position = Vector2(2300, 1101.4286)
+
+[node name="Background" type="Node2D" parent="." index="6" unique_id=900935816]
+z_index = -10
+script = ExtResource("8_3m0a6")
+
+[node name="Background1" type="Sprite2D" parent="Background" index="0" unique_id=949546576]
+position = Vector2(0, 500)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_1u75a")
+
+[node name="Background2" type="Sprite2D" parent="Background" index="1" unique_id=477258846]
+position = Vector2(1911, 500)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_1u75a")

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://1yfjhgn6xb56"]
 
+[ext_resource type="Script" uid="uid://dmmogw2od86jx" path="res://grandma.gd" id="2_4dsb2"]
 [ext_resource type="Texture2D" uid="uid://du0hg7pener72" path="res://img/障害物おばさん.png" id="2_vrh2m"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
@@ -9,6 +10,9 @@ height = 304.0
 
 [node name="grandma" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 position = Vector2(0, 12)
+script = ExtResource("2_4dsb2")
+speed = 300.0
+vertical_speed = 200.0
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
 scale = Vector2(0.3, 0.3)

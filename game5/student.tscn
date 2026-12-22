@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0ay6ij0sqlx0"]
 
 [ext_resource type="Texture2D" uid="uid://ca2qeggexpj38" path="res://img/主人公.png" id="2_5twd6"]
+[ext_resource type="Script" uid="uid://cy4b0w4hiqcso" path="res://student.gd" id="2_aycnr"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5twd6"]
@@ -9,6 +10,8 @@ height = 332.0
 
 [node name="student" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 position = Vector2(4, 7)
+script = ExtResource("2_aycnr")
+speed = 900
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
 scale = Vector2(0.3, 0.3)

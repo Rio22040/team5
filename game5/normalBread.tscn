@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c3gw6vrbiw0yr"]
 
+[ext_resource type="Script" uid="uid://c5faq21p6p648" path="res://normal_bread.gd" id="2_010nm"]
 [ext_resource type="Texture2D" uid="uid://mn8vsblphxfu" path="res://img/食パンアイテム.png" id="2_k6fip"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
@@ -7,6 +8,7 @@
 radius = 106.36729
 
 [node name="normalBread" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+script = ExtResource("2_010nm")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
 scale = Vector2(0.15, 0.15)
